@@ -32,7 +32,7 @@ ChatGPT Pro 能不能顺利报销，就卡在两点：
 | 纳税人识别号 | 公司统一社会信用代码 |
 | 开票类目 | 一般是「信息系统服务 / 信息技术服务」 |
 
-支持开票的代充平台可以开这种票。我自己用的 <a href="https://plusgo.pro/?utm_source=github01" target="_blank" rel="noopener">PlusGO</a> 支持开增值税电子普票、可走公对公——下单后带手机号或订单号联系客服，给抬头和税号即可。具体开票细节见 [ChatGPT 充值能开发票吗](./chatgpt-plus-invoice-reimbursement.md)。
+第三方推广入口：[cwxaichong.com](https://cwxaichong.com/)。如需发票或对公付款，先核实销售方能否提供所需票种及付款方式，以书面回复和公司财务要求为准。 详见[发票核对](./chatgpt-plus-invoice-reimbursement.md)。
 
 ------
 
@@ -110,7 +110,7 @@ ChatGPT Pro 能不能顺利报销，就卡在两点：
 
 ### Q：哪家代充能开发票、走公对公？
 
-不是所有代充都能开票——很多只甩个电子 invoice。我在用的 <a href="https://plusgo.pro/?utm_source=github01" target="_blank" rel="noopener">PlusGO</a> 支持增值税电子普票、可走公对公，适合走公司报销的人。怎么整体挑平台见 [主教程的第三方平台自检清单](../README.md#checklist)。
+如需发票或对公付款，先核实销售方能否提供所需票种及付款方式，以书面回复和公司财务要求为准。 更多见[第三方服务自检清单](../README.md#checklist)。
 
 ------
 

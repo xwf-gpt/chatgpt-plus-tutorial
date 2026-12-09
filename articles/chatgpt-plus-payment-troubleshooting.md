@@ -146,7 +146,7 @@ Chrome 不行就用 Edge、Safari、Firefox 再试一次。别在同一个浏览
 - 没有接入海外验证的卡，3D Secure 这关过不去；
 - 换了节点、清了缓存、无痕也试了，重试 3 次以上还是充不上。
 
-国内普通用户最省事的替代方案，就是用**支付宝 / 微信走靠谱的第三方自助代充**，把"海外支付"这段外包出去，自己只保留账号。我自己在用 <a href="https://plusgo.pro/?utm_source=github01" target="_blank" rel="noopener">PlusGO（plusgo.pro）</a>——支持 Go / Plus / Pro / Codex，自助充值不用交账号密码，平均 2–3 分钟到账，**充值失败 100% 原路退款**，还有 30 天掉订阅保障。比起在国内卡上一遍遍试到账号风控拉满，这条路现实太多。怎么挑平台见 [主教程的第三方平台自检清单](../README.md#checklist)。
+如果考虑第三方服务，可查看 [cwxaichong.com](https://cwxaichong.com/)。按商品页核对套餐、适用范围、总价、支付方式和售后条款；这是第三方服务，不是 OpenAI 官方入口。 不向第三方提供 ChatGPT 密码、验证码、Cookie、会话令牌或 API Key。遇到要求提供这些信息的流程，请停止操作。 先查清原扣款状态再决定，不要重复付款。
 
 ## 八、账号安全提醒
 

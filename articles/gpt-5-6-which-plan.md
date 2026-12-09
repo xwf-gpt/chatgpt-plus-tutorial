@@ -90,7 +90,7 @@ Plus 的订阅关系没有变化，GPT-5.6 Sol 是加进来的权益，不是新
 - [方法三：苹果 App Store 内购](../README.md#method-ios)：仅限苹果用户，风控趋严。
 - [方法四：共享账号](../README.md#method-shared)：不建议。
 
-我用的是 <a href="https://plusgo.pro/?utm_source=github01&utm_campaign=gpt56" target="_blank" rel="noopener">PlusGO（plusgo.pro）</a>，自助充值、支持开发票可报销。挑平台的标准见[第三方平台自检清单](../README.md#checklist)，别只看价格。
+第三方推广入口：[cwxaichong.com](https://cwxaichong.com/)。按商品页核对套餐、适用范围、总价、支付方式和售后条款；这是第三方服务，不是 OpenAI 官方入口。 参考[自检清单](../README.md#checklist)。
 
 ------
 
@@ -115,9 +115,9 @@ Free 用户在 ChatGPT Work 和 Codex 里能用到 Terra，但在 Chat 里用不
 
 ## 延伸阅读
 
-- 型号能力区别、`max` / `ultra` 模式、API 价格的完整拆解：<a href="https://plusgo.pro/blog/gpt-5-6-release-guide/?utm_source=github01&utm_campaign=gpt56" target="_blank" rel="noopener">GPT-5.6 发布了吗？Sol / Terra / Luna 区别</a>
-- 灰度迟迟没轮到、入口找不到：<a href="https://plusgo.pro/blog/gpt-5-6-sol-launch/?utm_source=github01&utm_campaign=gpt56" target="_blank" rel="noopener">GPT-5.6 Sol 正式上线，看不到入口怎么办</a>
-- 拿 GPT-5.6 写代码的实际体感：<a href="https://plusgo.pro/blog/gpt-5-6-vibe-coding-10-things/?utm_source=github01&utm_campaign=gpt56" target="_blank" rel="noopener">用 GPT-5.6 做 vibe coding 的 10 件事</a>
+- [ChatGPT 官方方案](https://chatgpt.com/pricing/)
+- [仓库教程首页](../README.md)
+
 - 回到主教程：[ChatGPT 充值 / 代充教程](../README.md)
 
 ------
