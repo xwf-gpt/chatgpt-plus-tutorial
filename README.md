@@ -1,14 +1,16 @@
-# <p align="center">[亲测可用] 2026 年 ChatGPT 充值 / 代充教程：支付宝、微信开通 GPT-5.6、ChatGPT Plus、Pro、Go、Codex</p>
+# ChatGPT Plus / Pro 充值与订阅指南：开通、续费、付款失败和到账排查
 
-<p align="center">本教程最新更新时间：2026 年 7 月 10 日 · 官方渠道，自助充值，不用交账号密码，支持开发票可报销</p>
+准备订阅或续费，先确认登录账号和原付款渠道；如果已经扣款，先查订单，不要重复下单。
 
-[![ChatGPT 订阅教程封面](./assets/images/chatgpt-plus-cover.png)](https://cwxaichong.com/)
+| 你现在遇到的问题 | 从这里开始 |
+| --- | --- |
+| 第一次开通，不知道有哪些付款渠道 | [ChatGPT Plus 订阅前准备](./articles/chatgpt-plus-without-overseas-card.md) |
+| 已有会员，想确认续费和管理入口 | [续费与订阅管理](./faq/README.md#价格续费与管理) |
+| 结账报错，银行卡被拒 | [付款失败排查](./troubleshooting/payment-failed.md) |
+| 已付款，但账户仍显示免费或订单处理中 | [到账状态排查](./troubleshooting/account-status.md) · [处理中订单怎么查](./troubleshooting/order-pending.md) |
+| 公司要发票或报销凭证 | [发票与报销前核对](./articles/chatgpt-plus-invoice-reimbursement.md) |
 
-**建议收藏 + Star 本 ChatGPT 充值教程，方便随时回来查，也防止丢失。**
-
-这两年几种主流路子我全都跑过一遍，踩的坑能写一本书。国内用户真正麻烦的地方，从来不是不会用 ChatGPT，而是卡在 **ChatGPT 充值 / 代充** 这道坎上——国内卡刷不动、支付页疯狂转圈、验证死活过不去、节点一换就被拒、第三方平台又不知道哪个靠谱。这篇就一次性把 2026 年还能走通的几种充值方式掰开揉碎讲清楚，让你少踩坑、少走弯路。
-
-想了解第三方服务，可直接跳到[方法二](#method-topup)，或从 [cwxaichong.com](https://cwxaichong.com/) 查看商品说明。按商品页核对套餐、适用范围、总价、支付方式和售后条款；这是第三方服务，不是 OpenAI 官方入口。
+**购买入口：** 先查看 [ChatGPT 官方套餐](https://chatgpt.com/pricing/)；如需了解第三方服务，可查看 [cwxaichong.com](https://cwxaichong.com/)，它不是 OpenAI 官方结账页，也不会改变官方地区或账号要求。下单前核对交付、价格和售后；已经付款的订单请回原渠道查。不要向第三方提供密码、验证码、Cookie、会话令牌或 API Key。
 
 ------
 
