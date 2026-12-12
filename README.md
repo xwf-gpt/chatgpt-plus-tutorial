@@ -67,7 +67,7 @@ GPT-5.6 已经在 2026 年 7 月 9 日正式公开发布，分批灰度放开。
 - [Plus 用满后要不要看 Pro](#pro)
 - [维护说明 / 更新记录](#changelog)
 
-> 更多资料：[GPT-5.6 要额外付费吗（Plus / Pro 各能用哪个型号）](./articles/gpt-5-6-which-plan.md) · [ChatGPT 充值能开发票吗（可报销 / 公对公）](./articles/chatgpt-plus-invoice-reimbursement.md) · [ChatGPT Pro 公司报销怎么入账](./articles/chatgpt-pro-company-reimbursement.md) · [没有国外信用卡怎么开通 ChatGPT Plus](./articles/chatgpt-plus-without-overseas-card.md) · [订阅页面支付异常排查](./articles/chatgpt-plus-payment-troubleshooting.md) · [排障清单](./troubleshooting/) · [常见问题](./faq/)
+> 更多资料：[GPT-5.6 要额外付费吗（Plus / Pro 各能用哪个型号）](./articles/gpt-5-6-which-plan.md) · [ChatGPT 充值发票与报销前核对](./articles/chatgpt-plus-invoice-reimbursement.md) · [ChatGPT Pro 公司报销怎么入账](./articles/chatgpt-pro-company-reimbursement.md) · [没有国外信用卡怎么开通 ChatGPT Plus](./articles/chatgpt-plus-without-overseas-card.md) · [订阅页面支付异常排查](./articles/chatgpt-plus-payment-troubleshooting.md) · [排障清单](./troubleshooting/) · [常见问题](./faq/)
 
 ------
 
@@ -144,7 +144,7 @@ ChatGPT 官方账单与第三方卖家开具的凭证不是同一种记录，能
 
 
 
-> 想看发票怎么开、普票能不能报销、抬头怎么填，详见专文：[ChatGPT Plus / Pro 充值能开发票吗？国内如何拿到可报销的增值税发票](./articles/chatgpt-plus-invoice-reimbursement.md)。
+> 已付款就回原渠道查订单与凭证，不要为了补票重复下单。未付款先问财务接受哪些凭证，再核对收款主体、所需票种和付款方式。详见[网页、苹果、安卓与第三方凭证查询](./articles/chatgpt-plus-invoice-reimbursement.md)。
 
 不同服务商的支付、交付和售后方式并不相同，以结账页和订单条款为准。
 
