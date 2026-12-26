@@ -7,6 +7,7 @@
 | 第一次开通，不知道有哪些付款渠道 | [ChatGPT Plus 订阅前准备](./articles/chatgpt-plus-without-overseas-card.md) |
 | 想一次买几个月或了解年卡 | [ChatGPT Plus 年付、活动与交付核对](./articles/chatgpt-plus-annual-billing.md) |
 | 已有会员，想确认续费和管理入口 | [续费与订阅管理](./faq/README.md#价格续费与管理) |
+| 原 ChatGPT 账号登录不上，还想停止自动扣款 | [无法登录时取消自动续费](./articles/chatgpt-cancel-subscription-lost-account.md) |
 | 结账报错，银行卡被拒 | [付款失败排查](./troubleshooting/payment-failed.md) |
 | 已付款，但账户仍显示免费或订单处理中 | [到账状态排查](./troubleshooting/account-status.md) · [处理中订单怎么查](./troubleshooting/order-pending.md) |
 | 公司要发票或报销凭证 | [发票与报销前核对](./articles/chatgpt-plus-invoice-reimbursement.md) |
