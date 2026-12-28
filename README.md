@@ -5,6 +5,7 @@
 | 你现在遇到的问题 | 从这里开始 |
 | --- | --- |
 | 第一次开通，不知道有哪些付款渠道 | [ChatGPT Plus 订阅前准备](./articles/chatgpt-plus-without-overseas-card.md) |
+| 网页结账币种变化或续费金额不同 | [Plus 币种与账单核对](./articles/chatgpt-plus-billing-currency.md) |
 | 想一次买几个月或了解年卡 | [ChatGPT Plus 年付、活动与交付核对](./articles/chatgpt-plus-annual-billing.md) |
 | 已有会员，想确认续费和管理入口 | [续费与订阅管理](./faq/README.md#价格续费与管理) |
 | 原 ChatGPT 账号登录不上，还想停止自动扣款 | [无法登录时取消自动续费](./articles/chatgpt-cancel-subscription-lost-account.md) |
