@@ -6,6 +6,7 @@
 | --- | --- |
 | 第一次开通，不知道有哪些付款渠道 | [ChatGPT Plus 订阅前准备](./articles/chatgpt-plus-without-overseas-card.md) |
 | 网页结账币种变化或续费金额不同 | [Plus 币种与账单核对](./articles/chatgpt-plus-billing-currency.md) |
+| 自动续费已扣款，想申请退款 | [Plus 续费退款与到账核对](./articles/chatgpt-plus-renewal-refund.md) |
 | 想一次买几个月或了解年卡 | [ChatGPT Plus 年付、活动与交付核对](./articles/chatgpt-plus-annual-billing.md) |
 | 已有会员，想确认续费和管理入口 | [续费与订阅管理](./faq/README.md#价格续费与管理) |
 | 原 ChatGPT 账号登录不上，还想停止自动扣款 | [无法登录时取消自动续费](./articles/chatgpt-cancel-subscription-lost-account.md) |
@@ -111,9 +112,9 @@ ChatGPT 官方账单与第三方卖家开具的凭证不是同一种记录，能
 
 1. 先确认自己的 ChatGPT 账号能正常登录。
 2. 如考虑第三方协助，打开 [cwxaichong.com](https://cwxaichong.com/) 查看可选方案。
-3. 确认套餐、收款信息和规则后，再决定是否支付。
-4. 不向第三方提供 ChatGPT 密码、验证码、Cookie、会话令牌或 API Key。遇到要求提供这些信息的流程，请停止操作。
-5. 等待开通结果，刷新 ChatGPT 页面确认 Plus 状态；保存订单号，长时间没变化时凭订单号联系售后。
+3. 付款前先看完整开通及核销说明。若流程要求登录会话（Session）、Cookie、密码、验证码或 API Key，请停止，不付款也不提交。无法确认流程不需要这些凭据时，先不要下单。
+4. 仅在本人账号符合使用资格且确认不需交出上述凭据时，再核对套餐、收款信息、交付和售后条件，决定是否购买。
+5. 已经付款的，凭原订单号向原渠道核对处理结果及售后，不要重复下单，也不要公开贴出账号凭据。
 
 
 
