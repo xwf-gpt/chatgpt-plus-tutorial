@@ -5,6 +5,7 @@
 | 你现在遇到的问题 | 从这里开始 |
 | --- | --- |
 | 第一次开通，不知道有哪些付款渠道 | [ChatGPT Plus 订阅前准备](./articles/chatgpt-plus-without-overseas-card.md) |
+| 账户资金余额看得到，结账仍需付款 | [ChatGPT 余额抵扣和续费核对](./articles/chatgpt-balance-plus-checkout.md) |
 | 网页结账币种变化或续费金额不同 | [Plus 币种与账单核对](./articles/chatgpt-plus-billing-currency.md) |
 | 自动续费已扣款，想申请退款 | [Plus 续费退款与到账核对](./articles/chatgpt-plus-renewal-refund.md) |
 | 想一次买几个月或了解年卡 | [ChatGPT Plus 年付、活动与交付核对](./articles/chatgpt-plus-annual-billing.md) |
